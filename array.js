@@ -94,3 +94,4 @@ console.log(colors)
 console.log(newLength)
 // the return type for push and unshift is th new length of the array after the operator
 // pop and shift return the removed elements from the array
+console.log("davies")
